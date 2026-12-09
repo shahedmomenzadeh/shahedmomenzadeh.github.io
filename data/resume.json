@@ -164,6 +164,63 @@
   ],
   "projects": [
     {
+      "id": "proj-tjpyeq",
+      "url": "https://github.com/shahedmomenzadeh/local-live-voice",
+      "urlLabel": "",
+      "en": {
+        "title": "Voice Agent + Built in Harness",
+        "subtitle": "local_voice_agent",
+        "description": "A low-latency, self-hosted bilingual (Persian / English) live voice assistant with a minimalist glassmorphic WebRTC UI, multi-model ASR & neural TTS, selectable headless CLI and OpenAI-compatible LLM backends, coding/workspace agent tools, and a bundled Siftdog + SearXNG web search MCP server.",
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "WebRTC",
+          "Docker",
+          "PyTorch",
+          "Hugging Face",
+          "ASR",
+          "Neural TTS",
+          "Tiny-Voca",
+          "Antigravity CLI",
+          "Claude Code CLI",
+          "OpenAI Codex CLI",
+          "MCP",
+          "Siftdog",
+          "SearXNG",
+          "Pytest",
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ]
+      },
+      "fa": {
+        "title": "دستیار صوتی لوکال + هارنس و MCP",
+        "subtitle": "ایجنت_صوتی_محلی",
+        "description": "یک دستیار صوتی زنده دوزبانه (فارسی / انگلیسی) با Latency پایین و قابلیت Self-hosting که از یک رابط کاربری مینیمال مبتنی بر Glassmorphism و WebRTC بهره می‌برد. این سیستم از چندین مدل ASR و Neural TTS پشتیبانی می‌کند، امکان انتخاب بین Headless CLI و LLM Backendهای سازگار با OpenAI را فراهم می‌سازد و شامل ابزارهای Coding / Workspace Agent و یک سرور MCP یکپارچه مبتنی بر Siftdog + SearXNG برای جست‌وجوی وب است.",
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "WebRTC",
+          "Docker",
+          "PyTorch",
+          "Hugging Face",
+          "ASR",
+          "Neural TTS",
+          "OpenRouter",
+          "Antigravity CLI",
+          "Claude Code CLI",
+          "OpenAI Codex CLI",
+          "MCP",
+          "Siftdog",
+          "SearXNG",
+          "Pytest",
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ]
+      }
+    },
+    {
       "id": "proj-neural-agent",
       "url": "https://github.com/shahedmomenzadeh/Neural-Agent",
       "urlLabel": "github.com/shahedmomenzadeh/Neural-Agent",

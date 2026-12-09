@@ -1,0 +1,46 @@
+name: Build Resume PDFs
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'data/resume.json'
+      - 'assets/pdf-template.js'
+      - 'scripts/build_pdfs.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-pdfs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Playwright & Chromium
+        run: |
+          pip install -r scripts/requirements.txt
+          playwright install --with-deps chromium
+
+      - name: Build EN and FA PDFs
+        run: python scripts/build_pdfs.py
+
+      - name: Commit updated PDFs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Shahed_Momenzadeh_Resume.pdf Shahed_Momenzadeh_Resume_FA.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: rebuild EN & FA resume PDFs [skip ci]"
+            git push
+          else
+            echo "No PDF changes to commit."
+          fi

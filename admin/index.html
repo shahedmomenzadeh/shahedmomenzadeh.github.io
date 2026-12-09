@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Admin — Shahed Momenzadeh</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B365D'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' fill='%23ffffff' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='700' letter-spacing='-1'%3ESM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+  <script>
+    (function () {
+      if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="admin-topbar">
+    <div class="topbar-left">
+      <a href="../" class="brand" title="Back to Resume Site">SM</a>
+      <div class="topbar-title-wrap">
+        <span class="topbar-title">Resume Admin</span>
+        <span id="mode-badge" class="badge badge-info">Detecting mode…</span>
+        <span id="dirty-badge" class="badge badge-warn hidden">Unsaved changes</span>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <button id="btn-discard-draft" class="btn btn-ghost hidden" type="button" title="Discard local draft and reload from server">Discard Draft</button>
+      <label class="btn btn-secondary" title="Import resume.json file">
+        <span>Import JSON</span>
+        <input id="input-import-json" type="file" accept=".json,application/json" hidden />
+      </label>
+      <button id="btn-export-json" class="btn btn-secondary" type="button">Export JSON</button>
+
+      <!-- Local Mode Actions -->
+      <button id="btn-local-save" class="btn btn-primary hidden" type="button">Save to Disk</button>
+      <button id="btn-local-build" class="btn btn-accent-outline hidden" type="button">Build PDFs</button>
+
+      <!-- GitHub Pages Mode Actions -->
+      <button id="btn-gh-settings" class="btn btn-secondary hidden" type="button">GitHub Settings</button>
+      <button id="btn-gh-publish" class="btn btn-primary hidden" type="button">Publish to GitHub</button>
+
+      <button id="btn-toggle-preview" class="btn btn-secondary" type="button" title="Show/Hide Live A4 PDF Preview">Hide Preview</button>
+      <a href="../" class="btn btn-ghost">View Site</a>
+      <button id="theme-toggle" class="btn btn-icon" type="button" aria-label="Toggle color theme" title="Toggle dark/light mode">
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="workspace" class="admin-workspace">
+    <!-- Left Sidebar -->
+    <aside class="sidebar" aria-label="Resume Sections">
+      <div class="sidebar-group">
+        <div class="sidebar-heading">Core Sections</div>
+        <nav id="core-nav" class="sidebar-nav">
+          <button type="button" class="nav-tab active" data-section="profile">Profile &amp; Summary</button>
+          <button type="button" class="nav-tab" data-section="skills">Skills</button>
+          <button type="button" class="nav-tab" data-section="projects">Projects</button>
+          <button type="button" class="nav-tab" data-section="experience">Experience</button>
+          <button type="button" class="nav-tab" data-section="education">Education</button>
+        </nav>
+      </div>
+
+      <div class="sidebar-group">
+        <div class="sidebar-heading-row">
+          <span class="sidebar-heading">Custom Sections</span>
+          <button id="btn-add-custom-section" class="btn-mini" type="button" title="Add custom section">+ Add</button>
+        </div>
+        <nav id="custom-nav" class="sidebar-nav"></nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <p class="sidebar-tip" id="mode-tip">Loading…</p>
+      </div>
+    </aside>
+
+    <!-- Center Editor -->
+    <main class="editor-pane">
+      <div class="editor-toolbar">
+        <h1 id="editor-heading" class="editor-heading">Profile &amp; Summary</h1>
+        <div class="lang-mode-switch" role="group" aria-label="Language Edit Mode">
+          <button type="button" class="seg-btn active" data-edit-lang="both">EN + FA</button>
+          <button type="button" class="seg-btn" data-edit-lang="en">English</button>
+          <button type="button" class="seg-btn" data-edit-lang="fa">Farsi</button>
+        </div>
+      </div>
+
+      <div id="editor-content" class="editor-content"></div>
+    </main>
+
+    <!-- Right Live A4 Preview -->
+    <aside id="preview-pane" class="preview-pane" aria-label="Live A4 PDF Preview">
+      <div class="preview-toolbar">
+        <div class="lang-mode-switch" role="group" aria-label="Preview Language">
+          <button type="button" class="seg-btn active" data-preview-lang="en">EN PDF</button>
+          <button type="button" class="seg-btn" data-preview-lang="fa">FA PDF</button>
+        </div>
+        <div class="preview-controls">
+          <span id="page-fit-badge" class="badge badge-ok">Fits 1 page</span>
+          <select id="preview-zoom" class="zoom-select" aria-label="Preview zoom">
+            <option value="0.5">50%</option>
+            <option value="0.62" selected>62%</option>
+            <option value="0.75">75%</option>
+            <option value="0.9">90%</option>
+            <option value="1">100%</option>
+          </select>
+          <button id="btn-print-preview" class="btn btn-secondary btn-sm" type="button">Print / Save PDF</button>
+        </div>
+      </div>
+      <div class="preview-stage">
+        <div id="preview-scaler" class="preview-scaler">
+          <iframe id="preview-iframe" title="Live A4 Resume Preview"></iframe>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- GitHub Settings & Publish Modal -->
+  <div id="gh-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="gh-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="gh-modal-title">GitHub Repository Settings</h2>
+        <button id="btn-gh-close" class="btn-icon-plain" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">
+          To publish directly from GitHub Pages, provide a GitHub Personal Access Token (Fine-grained PAT with <strong>Contents: Read and write</strong> permission for this repository). It is stored only in your browser's <code>localStorage</code>.
+        </p>
+        <div class="field-grid-2">
+          <label class="field">
+            <span>GitHub Owner</span>
+            <input id="gh-owner" type="text" placeholder="shahedmomenzadeh" />
+          </label>
+          <label class="field">
+            <span>Repository</span>
+            <input id="gh-repo" type="text" placeholder="shahedmomenzadeh.github.io" />
+          </label>
+        </div>
+        <div class="field-grid-2">
+          <label class="field">
+            <span>Branch</span>
+            <input id="gh-branch" type="text" placeholder="main" />
+          </label>
+          <label class="field">
+            <span>Commit Message</span>
+            <input id="gh-commit-msg" type="text" value="Update resume via Admin Panel" />
+          </label>
+        </div>
+        <label class="field">
+          <span>Personal Access Token (PAT)</span>
+          <input id="gh-token" type="password" placeholder="github_pat_..." autocomplete="off" />
+        </label>
+      </div>
+      <div class="modal-footer">
+        <button id="btn-gh-save-only" class="btn btn-secondary" type="button">Save Settings</button>
+        <button id="btn-gh-save-publish" class="btn btn-primary" type="button">Save &amp; Publish Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="../assets/pdf-template.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

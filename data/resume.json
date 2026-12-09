@@ -1,0 +1,399 @@
+{
+  "profile": {
+    "email": "m.shahed2001@gmail.com",
+    "github": "https://github.com/shahedmomenzadeh",
+    "githubLabel": "github.com/shahedmomenzadeh",
+    "phone": "",
+    "showPhoneInPdf": false,
+    "extraLinks": [],
+    "en": {
+      "name": "Shahed Momenzadeh",
+      "headline": "AI Researcher · Master's Candidate",
+      "location": "Tehran, Iran",
+      "summary": "AI Researcher and Master's Candidate specializing in Large Vision-Language Models (LVLMs), Generative/Agentic AI, and LLM inference optimization. Experienced in LLM post-training and alignment (SFT, GRPO), autonomous agent architectures, end-to-end computer vision and OCR pipelines, and multimodal medical data curation using PyTorch, HuggingFace, and LangChain."
+    },
+    "fa": {
+      "name": "شاهد مومن‌زاده",
+      "headline": "پژوهشگر هوش مصنوعی · دانشجوی کارشناسی ارشد",
+      "location": "تهران، ایران",
+      "summary": "پژوهشگر هوش مصنوعی و دانشجوی کارشناسی ارشد، متخصص در مدل‌های بزرگ بینایی-زبان (LVLMs)، هوش مصنوعی مولد و عامل‌محور (Generative / Agentic AI) و بهینه‌سازی استنتاج LLM. دارای تجربه در پس‌آموزش و هم‌ترازسازی مدل‌های زبانی (SFT, GRPO)، معماری عامل‌های خودمختار، پایپ‌لاین‌های سرتاسری بینایی ماشین و OCR، و گردآوری داده‌های چندوجهی پزشکی با استفاده از PyTorch، HuggingFace و LangChain."
+    }
+  },
+  "skills": [
+    {
+      "id": "skill-lang",
+      "en": {
+        "category": "Languages & Frameworks",
+        "items": [
+          "Python",
+          "PyTorch",
+          "OpenCV",
+          "HuggingFace",
+          "FastAPI",
+          "NumPy",
+          "SQLite",
+          "Docker",
+          "Shell",
+          "Git",
+          "Jupyter Notebook"
+        ]
+      },
+      "fa": {
+        "category": "زبان‌ها و فریم‌ورک‌ها",
+        "items": [
+          "Python",
+          "PyTorch",
+          "OpenCV",
+          "HuggingFace",
+          "FastAPI",
+          "NumPy",
+          "SQLite",
+          "Docker",
+          "Shell",
+          "Git",
+          "Jupyter Notebook"
+        ]
+      }
+    },
+    {
+      "id": "skill-genai",
+      "en": {
+        "category": "Generative AI & LLMs",
+        "items": [
+          "LLMs",
+          "Large Vision-Language Models (LVLMs)",
+          "Whisper",
+          "SFT",
+          "GRPO",
+          "LoRA / QLoRA",
+          "Prompt Engineering",
+          "Tool Calling"
+        ]
+      },
+      "fa": {
+        "category": "هوش مصنوعی مولد و LLMها",
+        "items": [
+          "LLMs",
+          "مدل‌های بزرگ بینایی-زبان (LVLMs)",
+          "Whisper",
+          "SFT",
+          "GRPO",
+          "LoRA / QLoRA",
+          "مهندسی پرامپت (Prompt Engineering)",
+          "فراخوانی ابزار (Tool Calling)"
+        ]
+      }
+    },
+    {
+      "id": "skill-inf",
+      "en": {
+        "category": "Inference & Deployment Optimization",
+        "items": [
+          "vLLM",
+          "Speculative Decoding",
+          "Continuous Batching",
+          "PagedAttention",
+          "KV Cache Management",
+          "Model Quantization"
+        ]
+      },
+      "fa": {
+        "category": "بهینه‌سازی استنتاج و استقرار",
+        "items": [
+          "vLLM",
+          "Speculative Decoding",
+          "Continuous Batching",
+          "PagedAttention",
+          "مدیریت KV Cache",
+          "کوانتیزاسیون مدل (Model Quantization)"
+        ]
+      }
+    },
+    {
+      "id": "skill-agent",
+      "en": {
+        "category": "Agentic AI & Retrieval",
+        "items": [
+          "Autonomous AI Agents",
+          "MCP",
+          "RAG",
+          "Agentic RAG",
+          "Multi-Agent Systems",
+          "LangChain",
+          "LangGraph",
+          "Vector DBs (FAISS, Chroma)"
+        ]
+      },
+      "fa": {
+        "category": "هوش مصنوعی عامل‌محور و بازیابی",
+        "items": [
+          "عامل‌های هوشمند خودمختار",
+          "MCP",
+          "RAG",
+          "Agentic RAG",
+          "سیستم‌های چندعاملی",
+          "LangChain",
+          "LangGraph",
+          "پایگاه‌های داده برداری (FAISS, Chroma)"
+        ]
+      }
+    },
+    {
+      "id": "skill-cv",
+      "en": {
+        "category": "Computer Vision & Document AI",
+        "items": [
+          "Object Detection (YOLO)",
+          "Semantic & Instance Segmentation",
+          "Object Tracking",
+          "OCR & Layout Analysis",
+          "Pre/Post-Processing"
+        ]
+      },
+      "fa": {
+        "category": "بینایی ماشین و هوش اسناد",
+        "items": [
+          "تشخیص اشیا (YOLO)",
+          "قطعه‌بندی معنایی و نمونه‌محور (Semantic & Instance Segmentation)",
+          "ردیابی اشیا (Object Tracking)",
+          "OCR و تحلیل چیدمان اسناد",
+          "پیش‌پردازش و پس‌پردازش"
+        ]
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-neural-agent",
+      "url": "https://github.com/shahedmomenzadeh/Neural-Agent",
+      "urlLabel": "github.com/shahedmomenzadeh/Neural-Agent",
+      "en": {
+        "title": "Neural-Agent — Always-On Personal AI Assistant",
+        "subtitle": "Always-On Personal AI Assistant",
+        "description": "Architected a containerized personal AI agent with Docker Compose featuring an SQLite worker queue, MCP server, two-tier LLM routing, persistent cross-session memory with nightly consolidation, cron scheduling, sandboxed execution with secret masking, and Telegram human-in-the-loop approvals.",
+        "technologies": [
+          "Python",
+          "Docker Compose",
+          "SQLite",
+          "MCP",
+          "OpenAI-Compatible APIs",
+          "Telegram Bot API",
+          "Multi-Agent Routing"
+        ]
+      },
+      "fa": {
+        "title": "Neural-Agent — دستیار هوش مصنوعی شخصی همیشه فعال",
+        "subtitle": "دستیار هوش مصنوعی شخصی همیشه فعال",
+        "description": "طراحی و پیاده‌سازی یک عامل هوش مصنوعی شخصی کانتینری‌شده با Docker Compose، شامل صف پردازش SQLite، سرور MCP، مسیریابی دولایه LLM، حافظه پایدار بین‌نشستی با یکپارچه‌سازی شبانه، زمان‌بندی Cron، اجرای ایزوله همراه با پنهان‌کاری اسرار (Secret Masking) و تأیید انسانی (Human-in-the-Loop) از طریق تلگرام.",
+        "technologies": [
+          "Python",
+          "Docker Compose",
+          "SQLite",
+          "MCP",
+          "OpenAI-Compatible APIs",
+          "Telegram Bot API",
+          "Multi-Agent Routing"
+        ]
+      }
+    },
+    {
+      "id": "proj-persian-ocr",
+      "url": "https://github.com/shahedmomenzadeh/persian-ocr",
+      "urlLabel": "github.com/shahedmomenzadeh/persian-ocr",
+      "en": {
+        "title": "Persian OCR & Document Intelligence Pipeline",
+        "subtitle": "End-to-End Document Pipeline",
+        "description": "Built a Dockerized Persian OCR system supporting PDF/image ingestion, layout and table detection, text recognition, and custom RTL post-processing (reading-order reconstruction, text normalization, spellchecking), exposed via FastAPI, CLI, and web UI.",
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "Docker",
+          "Computer Vision",
+          "Document Layout Analysis",
+          "NLP Post-Processing"
+        ]
+      },
+      "fa": {
+        "title": "پایپ‌لاین OCR فارسی و پردازش هوشمند اسناد",
+        "subtitle": "سامانه داکری‌شده پردازش اسناد",
+        "description": "ساخت سامانه داکری‌شده OCR فارسی با پشتیبانی از ورودی PDF و تصویر، تشخیص چیدمان و جدول، بازشناسی متن و پس‌پردازش اختصاصی راست‌به‌چپ (RTL) شامل بازسازی ترتیب خوانش، نرمال‌سازی متن و غلط‌یابی املایی، ارائه‌شده از طریق FastAPI، CLI و رابط وب.",
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "Docker",
+          "Computer Vision",
+          "Document Layout Analysis",
+          "NLP Post-Processing"
+        ]
+      }
+    },
+    {
+      "id": "proj-surgical-vlm",
+      "url": "https://github.com/shahedmomenzadeh/Surgical-VLM/",
+      "urlLabel": "github.com/shahedmomenzadeh/Surgical-VLM",
+      "en": {
+        "title": "Multimodal LVLM Alignment & Fine-Tuning (Qwen3-VL)",
+        "subtitle": "Surgical-VLM · SFT + GRPO",
+        "description": "Developed a post-training pipeline for Qwen3-VL-2B-Instruct on surgical video datasets using 4-bit QLoRA, combining Supervised Fine-Tuning (SFT) for domain adaptation with Group Relative Policy Optimization (GRPO) to enhance multimodal reasoning and procedural narration.",
+        "technologies": [
+          "Python",
+          "PyTorch",
+          "HuggingFace",
+          "LoRA / QLoRA",
+          "SFT",
+          "GRPO",
+          "Shell"
+        ]
+      },
+      "fa": {
+        "title": "هم‌ترازسازی و تنظیم دقیق چندوجهی LVLM (Qwen3-VL)",
+        "subtitle": "Surgical-VLM · SFT + GRPO",
+        "description": "توسعه پایپ‌لاین پس‌آموزش برای مدل Qwen3-VL-2B-Instruct روی مجموعه‌داده‌های ویدئوی جراحی با استفاده از 4-bit QLoRA، با ترکیب تنظیم دقیق نظارت‌شده (SFT) برای انطباق دامنه و بهینه‌سازی سیاست نسبی گروهی (GRPO) جهت ارتقای استدلال چندوجهی و روایت مرحله‌به‌مرحله جراحی.",
+        "technologies": [
+          "Python",
+          "PyTorch",
+          "HuggingFace",
+          "LoRA / QLoRA",
+          "SFT",
+          "GRPO",
+          "Shell"
+        ]
+      }
+    },
+    {
+      "id": "proj-tracker",
+      "url": "https://github.com/shahedmomenzadeh/tracker_dataset",
+      "urlLabel": "github.com/shahedmomenzadeh/tracker_dataset",
+      "en": {
+        "title": "Surgical Instrument Tracking & Kinematics",
+        "subtitle": "tracker_dataset · CV Pipeline",
+        "description": "Built an end-to-end surgical video analysis pipeline covering frame pre-processing, YOLO-based object detection and segmentation, and multi-object tracking with kinematic feature extraction (velocity, acceleration, jerk).",
+        "technologies": [
+          "Python",
+          "OpenCV",
+          "PyTorch",
+          "YOLO",
+          "Computer Vision",
+          "Jupyter Notebook"
+        ]
+      },
+      "fa": {
+        "title": "ردیابی ابزارهای جراحی و تحلیل سینماتیک",
+        "subtitle": "tracker_dataset · پایپ‌لاین بینایی ماشین",
+        "description": "پیاده‌سازی پایپ‌لاین سرتاسری تحلیل ویدئوهای جراحی شامل پیش‌پردازش فریم‌ها، تشخیص و قطعه‌بندی اشیا مبتنی بر YOLO و ردیابی چندشیئی همراه با استخراج ویژگی‌های سینماتیکی (سرعت، شتاب و جرک).",
+        "technologies": [
+          "Python",
+          "OpenCV",
+          "PyTorch",
+          "YOLO",
+          "Computer Vision",
+          "Jupyter Notebook"
+        ]
+      }
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-kntu",
+      "en": {
+        "role": "Graduate Researcher (Master's Thesis)",
+        "organization": "K. N. Toosi University of Technology",
+        "dates": "2024 – Present",
+        "bullets": [
+          "Engineered an end-to-end surgical video curation pipeline integrating automated downloading, GPU-accelerated Whisper transcription, and medical accuracy refinement via specialized language models.",
+          "Implemented gatekeeper networks to filter non-clinical content, multimodal analysis for surgical step/complication annotation, and fault-tolerant clip segmentation with auto-generated multiple-choice benchmarks.",
+          "Adapted LVLMs using LoRA / 4-bit QLoRA and a two-stage SFT + GRPO pipeline with multi-choice reward logic and custom mixed-modality patches.",
+          "Built a dual-granularity benchmark for clip-level atomic tasks and full-video narration with hybrid deterministic and LLM-as-a-Judge scoring.",
+          "Implemented adaptive frame-sampling and memory scheduling to manage resource constraints during long-video inference."
+        ]
+      },
+      "fa": {
+        "role": "پژوهشگر کارشناسی ارشد (پایان‌نامه)",
+        "organization": "دانشگاه صنعتی خواجه نصیرالدین طوسی",
+        "dates": "۲۰۲۴ – اکنون",
+        "bullets": [
+          "مهندسی پایپ‌لاین سرتاسری گردآوری و پالایش ویدئوهای جراحی شامل دریافت خودکار، رونویسی شتاب‌یافته با GPU از طریق Whisper و اصلاح دقت پزشکی توسط مدل‌های زبانی تخصصی.",
+          "پیاده‌سازی شبکه‌های دروازه‌بان (Gatekeeper Networks) برای حذف محتوای غیربالینی، تحلیل چندوجهی برای برچسب‌گذاری مراحل و عوارض جراحی، و برش مقاوم در برابر خطای کلیپ‌ها همراه با تولید خودکار آزمون‌های چندگزینه‌ای.",
+          "انطباق مدل‌های LVLM با LoRA / 4-bit QLoRA و پایپ‌لاین دو‌مرحله‌ای SFT + GRPO با منطق پاداش چندگزینه‌ای و وصله‌های اختصاصی برای داده‌های ترکیبی چندوجهی.",
+          "ساخت بنچمارک دوسطحی برای ارزیابی وظایف خرد در سطح کلیپ و روایت کامل ویدئو با امتیازدهی ترکیبی قطعی و LLM-as-a-Judge.",
+          "پیاده‌سازی نمونه‌برداری تطبیقی فریم و زمان‌بندی حافظه برای مدیریت محدودیت منابع در استنتاج ویدئوهای طولانی."
+        ]
+      }
+    },
+    {
+      "id": "exp-aras",
+      "en": {
+        "role": "Computer Vision Researcher",
+        "organization": "ARAS (Advanced Robotic and AI Solutions)",
+        "dates": "December 2023 – Present",
+        "bullets": [
+          "Designed and developed a computer vision system to analyze surgical videos and provide objective, data-driven feedback on surgeon performance.",
+          "Engineered a complete data curation pipeline producing a specialized dataset of over 6,000 annotated frames from cataract surgeries.",
+          "Implemented segmentation and multi-object tracking algorithms in PyTorch to extract surgical instrument motion trajectories."
+        ]
+      },
+      "fa": {
+        "role": "پژوهشگر بینایی ماشین",
+        "organization": "آراس (ARAS — Advanced Robotic and AI Solutions)",
+        "dates": "دسامبر ۲۰۲۳ – اکنون",
+        "bullets": [
+          "طراحی و توسعه سامانه بینایی ماشین برای تحلیل ویدئوهای جراحی و ارائه بازخورد عینی و داده‌محور درباره عملکرد جراح.",
+          "مهندسی پایپ‌لاین کامل آماده‌سازی داده و تولید مجموعه‌داده‌ای تخصصی شامل بیش از ۶٬۰۰۰ فریم برچسب‌گذاری‌شده از جراحی‌های آب‌مروارید.",
+          "پیاده‌سازی الگوریتم‌های قطعه‌بندی و ردیابی چندشیئی در PyTorch جهت استخراج مسیر حرکت ابزارهای جراحی."
+        ]
+      }
+    },
+    {
+      "id": "exp-daneshkar",
+      "en": {
+        "role": "Generative AI Bootcamp Mentor",
+        "organization": "Daneshkar",
+        "dates": "December 2025 – June 2026",
+        "bullets": [
+          "Mentored students in modern Generative AI workflows, prompt engineering, and LLM interaction strategies.",
+          "Taught vector databases (FAISS, Chroma), RAG, Agentic RAG pipelines, external API tool calling, and coordinated multi-agent AI systems.",
+          "Provided technical feedback, debugging support, and architectural guidance across hands-on capstone projects."
+        ]
+      },
+      "fa": {
+        "role": "منتور بوت‌کمپ هوش مصنوعی مولد",
+        "organization": "دانشکار (Daneshkar)",
+        "dates": "دسامبر ۲۰۲۵ – ژوئن ۲۰۲۶",
+        "bullets": [
+          "راهنمایی و منتورینگ دانشجویان در جریان‌های کاری مدرن هوش مصنوعی مولد، مهندسی پرامپت و راهبردهای تعامل با LLM.",
+          "آموزش پایگاه‌های داده برداری (FAISS, Chroma)، RAG، پایپ‌لاین‌های Agentic RAG، فراخوانی ابزارهای API خارجی و سیستم‌های هوش مصنوعی چندعاملی هماهنگ.",
+          "ارائه بازخورد فنی، کمک در اشکال‌زدایی و راهنمایی معماری در پروژه‌های عملی پایانی دوره."
+        ]
+      }
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-kntu",
+      "en": {
+        "school": "K. N. Toosi University of Technology",
+        "degree": "Master of Science in Electrical Engineering",
+        "dates": "Expected September 2026"
+      },
+      "fa": {
+        "school": "دانشگاه صنعتی خواجه نصیرالدین طوسی",
+        "degree": "کارشناسی ارشد مهندسی برق",
+        "dates": "سپتامبر ۲۰۲۶ (مورد انتظار)"
+      }
+    },
+    {
+      "id": "edu-shiraz",
+      "en": {
+        "school": "Shiraz University of Technology",
+        "degree": "Bachelor of Science in Electrical Engineering",
+        "dates": "February 2024"
+      },
+      "fa": {
+        "school": "دانشگاه صنعتی شیراز",
+        "degree": "کارشناسی مهندسی برق",
+        "dates": "فوریه ۲۰۲۴"
+      }
+    }
+  ],
+  "customSections": []
+}

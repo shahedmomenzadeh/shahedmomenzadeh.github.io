@@ -12,7 +12,7 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B365D'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' fill='%23ffffff' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='700' letter-spacing='-1'%3ESM%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <script>
     (function () {
@@ -50,6 +50,7 @@
           </svg>
           <span>FA PDF</span>
         </a>
+        <button id="lang-toggle" class="btn btn-icon btn-lang" type="button" aria-label="Switch language" title="Switch between English and Persian">FA</button>
         <button id="theme-toggle" class="btn btn-icon" type="button" aria-label="Toggle color theme" title="Toggle dark/light mode">
           <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
@@ -74,10 +75,10 @@
     <header class="hero">
       <div class="hero-status">
         <span class="status-dot" aria-hidden="true"></span>
-        <span>AI Researcher &middot; Master&rsquo;s Candidate</span>
+        <span id="hero-headline">AI Researcher &middot; Master&rsquo;s Candidate</span>
       </div>
-      <h1>Shahed Momenzadeh</h1>
-      <div class="contact-row">
+      <h1 id="hero-name">Shahed Momenzadeh</h1>
+      <div id="hero-contacts" class="contact-row">
         <span class="contact-item">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
@@ -102,15 +103,15 @@
     </header>
 
     <section id="summary" class="section">
-      <h2 class="section-title">Summary</h2>
-      <p class="summary-text">
+      <h2 class="section-title" data-i18n="summary">Summary</h2>
+      <p id="summary-text" class="summary-text">
         AI Researcher and Master&rsquo;s Candidate specializing in Large Vision-Language Models (LVLMs), Generative &amp; Agentic AI, and LLM inference optimization. Experienced in LLM post-training and alignment (SFT, GRPO), autonomous agent architectures, end-to-end computer vision and OCR pipelines, and multimodal medical data curation using PyTorch, HuggingFace, and LangChain.
       </p>
     </section>
 
     <section id="skills" class="section">
-      <h2 class="section-title">Skills</h2>
-      <div class="skills-grid">
+      <h2 class="section-title" data-i18n="skills">Skills</h2>
+      <div id="skills-grid" class="skills-grid">
         <div class="skill-row">
           <div class="skill-label">Languages &amp; Frameworks</div>
           <div class="skill-tags">
@@ -145,8 +146,8 @@
     </section>
 
     <section id="projects" class="section">
-      <h2 class="section-title">Projects</h2>
-      <div class="projects-grid">
+      <h2 class="section-title" data-i18n="projects">Projects</h2>
+      <div id="projects-grid" class="projects-grid">
         <article class="project-card">
           <div class="project-head">
             <h3>
@@ -234,8 +235,8 @@
     </section>
 
     <section id="experience" class="section">
-      <h2 class="section-title">Experience</h2>
-      <div class="timeline">
+      <h2 class="section-title" data-i18n="experience">Experience</h2>
+      <div id="experience-timeline" class="timeline">
         <article class="exp-item">
           <div class="exp-header">
             <div>
@@ -286,8 +287,8 @@
     </section>
 
     <section id="education" class="section">
-      <h2 class="section-title">Education</h2>
-      <div class="edu-list">
+      <h2 class="section-title" data-i18n="education">Education</h2>
+      <div id="education-list" class="edu-list">
         <div class="edu-item">
           <div>
             <h3>K. N. Toosi University of Technology</h3>
@@ -305,13 +306,16 @@
       </div>
     </section>
 
+    <div id="custom-sections"></div>
+
     <footer class="footer">
-      <span>Shahed Momenzadeh</span>
-      <div class="footer-links">
+      <span id="footer-name">Shahed Momenzadeh</span>
+      <div id="footer-links" class="footer-links">
         <a href="mailto:m.shahed2001@gmail.com">Email</a>
         <a href="https://github.com/shahedmomenzadeh" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="Shahed_Momenzadeh_Resume.pdf" download>Resume (EN)</a>
         <a href="Shahed_Momenzadeh_Resume_FA.pdf" download>Resume (FA)</a>
+        <a href="admin/">Admin</a>
       </div>
     </footer>
   </main>
